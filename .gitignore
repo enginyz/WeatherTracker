@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+.vscode/
+
+# Local environment settings (keep secrets out of git)
+**/appsettings.Development.json
